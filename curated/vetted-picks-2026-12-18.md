@@ -15,6 +15,12 @@
 - **muse-skill-scout**（github.com/HUANG-J-J/muse-skill-scout，38 星）——自动挖高赞技能并查风险；思路可借鉴，本体与现有每日侦察流程重叠，不必叠加安装。
 - **awesome-muse-skills**（github.com/aicodedecode/awesome-muse-skills，527 星）——技能总目录，只作索引翻查，不整包导入。
 
+## 候选观察（理念对口、条件未齐）
+- **麦田 mdldm-maitian**（github.com/CzzzzzzJ/mdldm-maitian，MIT）——Agent 驱动的多平台发布工作台：AI 填好各平台文案/封面/定时，人点最后一下发布，数据自动回收。理念与既定分工（AI 做九成、人做最后一成）一致。未齐条件：支持 B站/抖音/小红书/视频号/YouTube/X/Instagram，**没有 Facebook 与 TikTok 国际版**，只对华语内容线全对口；且自管浏览器登录态与一窗一 IP 的比特浏览器矩阵如何共存未实测。部署前须先审计代码、在闲置机试点，不照帖子的一行远程脚本直接装机。
+
+## 免费额度注记（2026-12-19 帖子评判后收）
+- **Groq 免费档**（console.groq.com）——免费高速推理（开源权重模型），可作批量小任务（初筛、互译、日报生成）的免费卸载口，省按量 API 费。**数据边界：走境外第三方服务器，客户资料与个人数据一律不得经过**，只跑公开/自有内容。落地前按当期控制台额度实测，不信帖子数字。
+
 ## 工具注记（库，非技能，按需引用）
 Remotion（程序化出片）、WhisperX（字幕轴）、librosa（卡点）、FFmpeg（收尾导出）、GSAP／Three.js／Lottie（动效）均为著名开源库，写代码时按需引用，不预装、不囤积。
 

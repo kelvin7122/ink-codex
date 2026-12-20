@@ -8,6 +8,7 @@
 - `plays/claude-assistant-plays.md` —— 私人助理六种玩法（情报推送、信息过滤、Skill 自找、选题雷达、人机接力、共享知识库）及各自的配置要点。
 - `active-learning/SKILL.md` —— 主动学习：任务卡住或结果不符时，先查记忆、再搜索、确认后使用、验收后记录方法的流程（含方法模板）。
 - `curated/` —— 精选索引：外部帖子/项目经逐个查证与风险评判后的可用清单与明确不装清单（含理由），按批次追加。
+- `video-production/SKILL.md` —— AI 视频生产方法：六段式提示词、角色设定表锁角色、分段拼接、抽帧验收清单。提炼自三个 MIT 开源 Skill（muse-video-skill、muse-video-prompt-skill、Muse-animated-short-film），与具体模型无关。
 
 ## Agent 使用方式
 1. 先读 `work-modes/SKILL.md`，把常开底层（01 反讨好、07 零幻觉、11 反降智）作为默认工作方式。
