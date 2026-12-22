@@ -9,6 +9,9 @@
 - `active-learning/SKILL.md` —— 主动学习：任务卡住或结果不符时，先查记忆、再搜索、确认后使用、验收后记录方法的流程（含方法模板）。
 - `curated/` —— 精选索引：外部帖子/项目经逐个查证与风险评判后的可用清单与明确不装清单（含理由），按批次追加。
 - `video-production/SKILL.md` —— AI 视频生产方法：六段式提示词、角色设定表锁角色、分段拼接、抽帧验收清单。提炼自三个 MIT 开源 Skill（muse-video-skill、muse-video-prompt-skill、Muse-animated-short-film），与具体模型无关。
+- `grill-alignment/SKILL.md` —— 开工前拷问对齐：把需求当决策树，按前沿分轮提问、每题附推荐答案，事实自己查、决定归用户，对齐前不动手。提炼自 mattpocock/skills 的 grilling（MIT）。
+- `project-glossary/SKILL.md` —— 项目术语表与决策记录：维护 GLOSSARY.md 统一项目用词，冲突当场指出、模糊词当场收紧；ADR 只记难逆转、无上下文会惊讶、有真实取舍的决定。提炼自 mattpocock/skills 的 domain-modeling（MIT）。
+- `feedback-loop-tdd/SKILL.md` —— 反馈循环（红-绿-重构）：先与用户约好测试接缝，再一次一个垂直切片；含好测试标准与四大反模式。提炼自 mattpocock/skills 的 tdd（MIT）。
 
 ## Agent 使用方式
 1. 先读 `work-modes/SKILL.md`，把常开底层（01 反讨好、07 零幻觉、11 反降智）作为默认工作方式。
